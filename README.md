@@ -65,3 +65,8 @@ $ vi config/config.local.js
 $ npm start
 $ npm stop
 ```
+
+
+### License
+
+This project is licensed under the [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) license.
